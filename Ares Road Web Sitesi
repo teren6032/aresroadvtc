@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Ares Road VTC</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+  <link href="https://unpkg.com/aos@2.3.1/dist/aos.css" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet">
+  <style>
+    body {scroll-behavior: smooth;}
+    .hero-bg {background: url('https://images.unsplash.com/photo-1611516378726-5a32a49b82fc?auto=format&fit=crop&w=1350&q=80') center/cover no-repeat;}
+    .glass {backdrop-filter: blur(10px); background: rgba(255,255,255,0.1); border-radius: 15px;}
+  </style>
+</head>
+<body class="bg-gray-900 text-white">
+
+<header class="fixed w-full top-0 z-50 bg-gray-900/80 glass flex justify-between items-center px-8 py-4">
+  <div class="text-2xl font-bold">Ares Road VTC</div>
+  <nav class="space-x-6">
+    <a href="#hero" class="hover:text-yellow-400">Ana Sayfa</a>
+    <a href="#about" class="hover:text-yellow-400">Hakkımızda</a>
+    <a href="#events" class="hover:text-yellow-400">Konvoy Takvimi</a>
+    <a href="#team" class="hover:text-yellow-400">Ekibimiz</a>
+    <a href="#gallery" class="hover:text-yellow-400">Galeri</a>
+    <a href="#contact" class="hover:text-yellow-400">İletişim</a>
+    <a href="#privacy" class="hover:text-yellow-400">Gizlilik & Çerez</a>
+  </nav>
+</header>
+
+<section id="hero" class="hero-bg h-screen flex flex-col justify-center items-center text-center px-4">
+  <h1 class="text-5xl md:text-6xl font-extrabold mb-6" data-aos="fade-up">Ares Road VTC</h1>
+  <p class="text-xl md:text-2xl mb-8" data-aos="fade-up" data-aos-delay="100">Türkiye'nin en profesyonel sanal konvoy topluluğu</p>
+  <a href="https://discord.gg/" class="px-8 py-3 bg-yellow-500 text-gray-900 font-bold rounded-full hover:bg-yellow-600 transition" data-aos="fade-up" data-aos-delay="200">Discord'a Katıl</a>
+</section>
+
+<section id="about" class="py-24 px-8 text-center bg-gray-800">
+  <h2 class="text-4xl font-bold mb-12" data-aos="fade-up">Hakkımızda</h2>
+  <div class="grid md:grid-cols-3 gap-8 max-w-6xl mx-auto">
+    <div class="glass p-6" data-aos="fade-up">
+      <i class="fa-solid fa-users text-4xl mb-4"></i>
+      <h3 class="text-2xl font-semibold mb-2">Aktif Üyeler</h3>
+      <p>18+ aktif sanal sürücü.</p>
+    </div>
+    <div class="glass p-6" data-aos="fade-up" data-aos-delay="100">
+      <i class="fa-solid fa-truck-fast text-4xl mb-4"></i>
+      <h3 class="text-2xl font-semibold mb-2">Tamamlanan Konvoy</h3>
+      <p>5+ başarılı konvoy.</p>
+    </div>
+    <div class="glass p-6" data-aos="fade-up" data-aos-delay="200">
+      <i class="fa-solid fa-clock text-4xl mb-4"></i>
+      <h3 class="text-2xl font-semibold mb-2">7/24 Destek</h3>
+      <p>Her zaman yanınızdayız.</p>
+    </div>
+  </div>
+</section>
+
+<section id="team" class="py-24 px-8 text-center bg-gray-800">
+<h2 class="text-4xl font-bold mb-12" data-aos="fade-up">Ekibimiz</h2>
+<div class="grid md:grid-cols-4 lg:grid-cols-6 gap-8 max-w-7xl mx-auto">
+<div class="glass p-6" data-aos="fade-up">
+<img src="https://cdn.discordapp.com/attachments/1431284673702789214/1441732330933981234/Ekran_Alnts.PNG?ex=6922dd5d&is=69218bdd&hm=6c82f422d4edd8c4d41f4c1a9f32bf303f05ce270efcf5f350fb16720d573fb9&" alt="Eren" class="rounded-full mx-auto mb-4">
+<h3 class="text-2xl font-semibold mb-2">Eren</h3>
+<p>Owner</p>
+</div>
+<div class="glass p-6" data-aos="fade-up" data-aos-delay="100">
+<img src="https://cdn.discordapp.com/attachments/1431284673702789214/1441732330933981234/Ekran_Alnts.PNG?ex=6922dd5d&is=69218bdd&hm=6c82f422d4edd8c4d41f4c1a9f32bf303f05ce270efcf5f350fb16720d573fb9&" alt="Ferhat" class="rounded-full mx-auto mb-4">
+<h3 class="text-2xl font-semibold mb-2">Ferhat</h3>
+<p>Founder</p>
+</div>
+<div class="glass p-6" data-aos="fade-up" data-aos-delay="200">
+<img src="https://cdn.discordapp.com/attachments/1431284673702789214/1441732330933981234/Ekran_Alnts.PNG?ex=6922dd5d&is=69218bdd&hm=6c82f422d4edd8c4d41f4c1a9f32bf303f05ce270efcf5f350fb16720d573fb9&" alt="Anatoli" class="rounded-full mx-auto mb-4">
+<h3 class="text-2xl font-semibold mb-2">Anatoli</h3>
+<p>CEO</p>
+</div>
+<div class="glass p-6" data-aos="fade-up" data-aos-delay="300">
+<img src="https://cdn.discordapp.com/attachments/1431284673702789214/1441732330933981234/Ekran_Alnts.PNG?ex=6922dd5d&is=69218bdd&hm=6c82f422d4edd8c4d41f4c1a9f32bf303f05ce270efcf5f350fb16720d573fb9&" alt="Hüseyin" class="rounded-full mx-auto mb-4">
+<h3 class="text-2xl font-semibold mb-2">Hüseyin</h3>
+<p>CAO</p>
+</div>
+<div class="glass p-6" data-aos="fade-up" data-aos-delay="400">
+<img src="https://cdn.discordapp.com/attachments/1431284673702789214/1441732330933981234/Ekran_Alnts.PNG?ex=6922dd5d&is=69218bdd&hm=6c82f422d4edd8c4d41f4c1a9f32bf303f05ce270efcf5f350fb16720d573fb9&" alt="Emir" class="rounded-full mx-auto mb-4">
+<h3 class="text-2xl font-semibold mb-2">Emir</h3>
+<p>Human Resources</p>
+</div>
+<div class="glass p-6" data-aos="fade-up" data-aos-delay="500">
+<img src="https://cdn.discordapp.com/attachments/1431284673702789214/1441732330933981234/Ekran_Alnts.PNG?ex=6922dd5d&is=69218bdd&hm=6c82f422d4edd8c4d41f4c1a9f32bf303f05ce270efcf5f350fb16720d573fb9&" alt="Kadir" class="rounded-full mx-auto mb-4">
+<h3 class="text-2xl font-semibold mb-2">Kadir</h3>
+<p>Trucksbook Manager</p>
+</div>
+</div>
+</section>
+
+<section id="gallery" class="py-24 px-8 text-center">
+<h2 class="text-4xl font-bold mb-12" data-aos="fade-up">Galeri</h2>
+<div class="grid sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 gap-6 max-w-7xl mx-auto">
+<img src="https://cdn.discordapp.com/attachments/1431284673702789214/1441739982665678858/ets2_20251110_215227_00.png?ex=6922e47e&is=692192fe&hm=9595773a552358f1bfe6aba25513c67ce58cdea00997a2de42c4c3cca7643b63&" alt="Galeri 1" class="gallery-img" data-aos="zoom-in" data-aos-delay="100">
+<img src="https://cdn.discordapp.com/attachments/1431284673702789214/1441739983185645618/ets2_20251114_204031_00.png?ex=6922e47e&is=692192fe&hm=6c130ac78e22cb3e2090244bb8b21562d45b138cd5fe0868f92ecd4560b9d598&" alt="Galeri 2" class="gallery-img" data-aos="zoom-in" data-aos-delay="200">
+<img src="https://cdn.discordapp.com/attachments/1431284673702789214/1441739983831699548/ets2_20251114_204039_00.png?ex=6922e47e&is=692192fe&hm=d08fc0f068089bf34e98890830594b85a3abd6ec384ca0f6c85ae6a1aafd6c6a&" alt="Galeri 3" class="gallery-img" data-aos="zoom-in" data-aos-delay="300">
+<img src="https://cdn.discordapp.com/attachments/1431284673702789214/1441739984364240906/ets2_20251114_204051_00.png?ex=6922e47e&is=692192fe&hm=d521404ee7ae62e3614a9b3315b6c95d5f29e0a642501b2abb0afa468def7f1a&" alt="Galeri 4" class="gallery-img" data-aos="zoom-in" data-aos-delay="400">
+<img src="https://cdn.discordapp.com/attachments/1431284673702789214/1441741709095735386/ets2_20251114_233410_00.jpg?ex=6922e619&is=69219499&hm=1d2c6334943b8a7307fe2f68b6a004e3ad6bb26659b6552eae43fcca0c608047&" alt="Galeri 4" class="gallery-img" data-aos="zoom-in" data-aos-delay="500">
+</div>
+</section>
+
+<section id="contact" class="py-24 px-8 text-center">
+  <h2 class="text-4xl font-bold mb-12" data-aos="fade-up">İletişim</h2>
+  <p data-aos="fade-up" data-aos-delay="100">Bize ulaşmak için Discord veya sosyal medya üzerinden iletişime geçebilirsiniz.</p>
+  <div class="mt-8 space-x-6" data-aos="fade-up" data-aos-delay="200">
+    <a href="https://discord.gg/fMeQdeX8PZ" class="text-blue-400 text-3xl hover:text-blue-500"><i class="fab fa-discord"></i></a>
+    <a href="https://www.instagram.com/aresroadvtc/" class="text-pink-400 text-3xl hover:text-pink-500"><i class="fab fa-instagram"></i></a>
+    <a href="https://www.youtube.com/@AresRoadVTC" class="text-red-500 text-3xl hover:text-red-600"><i class="fab fa-youtube"></i></a>
+    <a href="https://twitch.tv/erenkral78" class="text-pink-500 text-3xl hover:text-pink-600"><i class="fab fa-twitch"></i></a>
+  </div>
+</section>
+
+<section id="privacy" class="py-24 px-8 text-center bg-gray-700" data-aos="fade-up">
+<h2 class="text-4xl font-bold mb-12">Gizlilik ve Çerez Politikası</h2>
+<p data-aos="fade-up" data-aos-delay="100">Bu site, kullanıcı deneyimini geliştirmek için çerezler kullanmaktadır. Siteyi kullanarak çerezlerin kullanımını kabul etmiş olursunuz. Kişisel verileriniz yalnızca topluluk yönetimi ve site hizmetleri için kullanılmaktadır.</p>
+</section>
+
+<footer class="py-8 text-center bg-gray-900/80 glass">
+  © 2025 Ares Road VTC - Tüm Hakları Saklıdır
+</footer>
+
+<div class="cookie-banner" id="cookieBanner">
+<span>Bu site çerezleri kullanır. Devam ederek kabul etmiş olursunuz.</span>
+<button onclick="document.getElementById('cookieBanner').style.display='none'">Kabul Et</button>
+</div>
+
+<script>AOS.init();</script>
+</body>
+</html>
